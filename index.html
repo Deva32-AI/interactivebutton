@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="body">
+
+    <header>
+        <h1>Deva Dharshini</h1>
+        <p>Web Developer | Java Learner | Student</p>
+        <button onclick="changeTheme()">Change Theme</button>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Passionate student learning Web Development and Java.
+            Interested in building responsive websites and mobile apps.
+        </p>
+    </section>
+
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+        </ul>
+    </section>
+
+    <script>
+        let dark = false;
+
+        function changeTheme() {
+            const body = document.getElementById("body");
+
+            if (!dark) {
+                body.style.backgroundColor = "#1e293b";
+                body.style.color = "white";
+                dark = true;
+            } else {
+                body.style.backgroundColor = "#f8fafc";
+                body.style.color = "#333";
+                dark = false;
+            }
+        }
+    </script>
+
+</body>
+</html>
